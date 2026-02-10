@@ -3,4 +3,4 @@ elevenlabs
 playsound
 pygobject
 pyaudio
-protobuf==4.25.8
+protobuf==5.29.6
